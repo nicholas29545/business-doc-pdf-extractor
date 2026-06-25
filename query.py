@@ -29,7 +29,7 @@ try:
         query = f'SELECT * FROM {selected_table_name}'
         
         pd.options.display.max_columns = None
-        pd.options.display.max_colwidth = None
+        # pd.options.display.max_colwidth = None
         
         table = pd.read_sql_query(query, conn)
         print(table)
